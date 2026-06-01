@@ -1,13 +1,15 @@
 # D&D 2024 Player References
 
-Quick-reference markdown files for the 2024 Player's Handbook. Everything a player needs to build and run a character.
+Quick-reference markdown files for the 2024 Player's Handbook and supplements. Everything a player needs to build and run a character.
+
+**Sources:** 2024 PHB, Lorwyn: First Light
 
 ## Contents
 
 | File | What's in it |
 |------|-------------|
 | [character-creation.md](character-creation.md) | Step-by-step character creation |
-| [species.md](species.md) | All playable species |
+| [species.md](species.md) | All playable species (PHB + Lorwyn: First Light) |
 | [backgrounds.md](backgrounds.md) | All backgrounds |
 | [feats.md](feats.md) | All feats (Origin, General, Fighting Style, Epic Boon) |
 

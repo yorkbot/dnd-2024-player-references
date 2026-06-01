@@ -158,6 +158,8 @@ Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells yo
 |---------|---------|---------|---------|
 | Drow | The range of your Darkvision increases to 120 feet. You also know the Dancing Lights cantrip. | Faerie Fire | Darkness |
 | High Elf | You know the Prestidigitation cantrip. Whenever you finish a Long Rest, you can replace that cantrip with a different cantrip from the Wizard spell list. | Detect Magic | Misty Step |
+| Lorwyn Elf | You know the Thorn Whip cantrip. | Command | Silence |
+| Shadowmoor Elf | The range of your Darkvision increases to 120 feet. You also know the Starry Wisp cantrip. | Heroism | Gentle Repose |
 | Wood Elf | Your Speed increases to 35 feet. You also know the Druidcraft cantrip. | Longstrider | Pass without Trace |
 
 **Fey Ancestry.** You have Advantage on saving throws you make to avoid or end the Charmed condition.
@@ -241,6 +243,32 @@ Intelligence, Wisdom, or Charisma is your spellcasting ability for the spells yo
 
 ---
 
+## Lorwyn Changeling
+
+*Source: Lorwyn: First Light*
+
+*Lorwyn changelings are charismatic shapeshifters able to crudely mimic the forms of creatures and plants. No matter their form, they keep their key traits: blue-green skin, tufts of tentacle-like fur, and bulbous yellow eyes with slitted pupils. Unlike most shapeshifters, their innate powers don't allow them to truly disguise themselves; their transformations are purely surface level.*
+
+*Many changelings live in Velis Vel Grotto, a vast mystical cave, and once per year make a pilgrimage there to contemplate their past deeds.*
+
+**Creature Type:** Humanoid
+
+**Size:** Medium (about 4-7 feet tall) or Small (about 2-4 feet tall), chosen when you select this species
+
+**Speed:** 30 feet
+
+### Traits
+
+**Darkvision.** You have Darkvision with a range of 120 feet.
+
+**Delightful Imitator.** You have proficiency in the Performance skill.
+
+**Shape Self.** As an action, you can reshape your body to a two-legged Humanoid shape or to a four-legged Beast shape. While you have a Humanoid shape, you can wear clothing and armor made for a Humanoid of your size.
+
+**Unpredictable Movement.** Whenever you roll Initiative, you can immediately move up to half your Speed, provided you don't have Disadvantage on the Initiative roll.
+
+---
+
 ## Human
 
 *Found throughout the multiverse, humans are as varied as they are numerous, and they endeavor to achieve as much as they can in the years they are given. Their ambition and resourcefulness are commended, respected, and feared on many worlds.*
@@ -280,6 +308,36 @@ You can use this trait a number of times equal to your Proficiency Bonus, and yo
 **Darkvision.** You have Darkvision with a range of 120 feet.
 
 **Relentless Endurance.** When you are reduced to 0 Hit Points but not killed outright, you can drop to 1 Hit Point instead. Once you use this trait, you can't do so again until you finish a Long Rest.
+
+---
+
+## Rimekin
+
+*Source: Lorwyn: First Light*
+
+*Rimekin are frost-touched descendants of flamekin whose fiery essence has cooled into icy blue "flames." Where flamekin burn with inner fire, rimekin radiate a cold so deep it manifests as pale blue light flickering across their skin. Their transformation from fire to frost is a mystery even to the rimekin themselves.*
+
+**Creature Type:** Humanoid
+
+**Size:** Medium (about 4-7 feet tall) or Small (about 2-4 feet tall), chosen when you select this species
+
+**Speed:** 30 feet
+
+### Traits
+
+**Cold Fire Magic.** You know the Ray of Frost cantrip. When you reach character levels 3 and 5, you learn a higher-level spell, as shown below. You always have those spells prepared. You can cast each of them once without a spell slot, and you regain the ability to cast them in that way when you finish a Long Rest. You can also cast the spells using any spell slots you have of the appropriate level. When you cast Flame Blade using this trait, the spell deals Cold damage instead of Fire damage.
+
+| Level | Spell |
+|-------|-------|
+| 1 | Ray of Frost (cantrip) |
+| 3 | Ice Knife |
+| 5 | Flame Blade (Cold damage) |
+
+Intelligence, Wisdom, or Charisma is your spellcasting ability for these spells (choose the ability when you select this species).
+
+**Cold Resistance.** You have Resistance to Cold damage.
+
+**Darkvision.** You have Darkvision with a range of 60 feet.
 
 ---
 
